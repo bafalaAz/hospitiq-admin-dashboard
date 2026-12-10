@@ -1,0 +1,240 @@
+/* ==========================================================================
+   HospitIQ Design Tokens — Dribbble AI Hospital Palette + Dashboard v55 Motion
+   ========================================================================== */
+
+:root {
+  --font: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Light Canvas & Surfaces (Matched to HospitIQ Dribbble Shot) */
+  --page: #edf1f5;
+  --shell: #f4f6f8;
+  --card: #ffffff;
+  --sunk: #f3f5f8;
+  --sunk-2: #e9eef3;
+  --line: #e8edf2;
+  --line-soft: #f1f4f8;
+  --line-strong: #d6dfe8;
+
+  /* Ink & Obsidian Dark Card */
+  --dark: #0a0b0e;
+  --dark-2: #171920;
+  --dark-ink: #ffffff;
+  --ink: #0f172a;
+  --ink-2: #475569;
+  --mute: #64748b;
+  --mute-2: #94a3b8;
+
+  /* Default HospitIQ Brand Accent: Vibrant Cyan (#00AEEF) */
+  --accent: #00aeef;
+  --accent-700: #0092cc;
+  --accent-deep: #008fc8;
+  --accent-sky: #29bdf0;
+  --accent-ice: #9ce0fa;
+  --accent-200: #bae9fb;
+  --accent-100: #dff5fd;
+  --accent-50: #eefafe;
+
+  /* Semantic Status */
+  --good: #059669;
+  --good-bg: #dcfce7;
+  --warn: #b45309;
+  --warn-bg: #fef3c7;
+  --bad: #ef4444;
+  --bad-bg: #fee2e2;
+  --indigo: #4f46e5;
+  --indigo-bg: #e0e7ff;
+  --violet: #7c3aed;
+  --violet-bg: #ede9fe;
+
+  /* Chart Surfaces */
+  --track: #edf1f5;
+  --bar-muted: #e5e8ec;
+  --bar-track: #f5f7fa;
+  --hatch-stroke: rgba(255, 255, 255, 0.34);
+  --slot-border: #dbe2ea;
+
+  /* Radii & Spacing */
+  --r-shell: 28px;
+  --r-card: 22px;
+  --r-md: 16px;
+  --r-sm: 12px;
+  --r-pill: 999px;
+  --gap: 16px;
+  --card-pad: 20px;
+  --body-size: 13.5px;
+
+  /* Elevation */
+  --sh-shell: 0 4px 14px rgba(15, 23, 42, 0.04), 0 30px 64px -32px rgba(15, 23, 42, 0.16);
+  --sh-card: 0 1px 2px rgba(15, 23, 42, 0.03), 0 10px 26px -20px rgba(15, 23, 42, 0.18);
+  --sh-float: 0 4px 12px rgba(15, 23, 42, 0.06), 0 22px 44px -22px rgba(15, 23, 42, 0.22);
+  --sh-pop: 0 12px 28px -10px rgba(15, 23, 42, 0.16), 0 28px 60px -24px rgba(15, 23, 42, 0.24);
+  --sh-accent: 0 10px 24px -10px color-mix(in srgb, var(--accent) 68%, transparent);
+
+  /* Motion — Exact Dashboard v55 Curves */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.46, 0.5, 1);
+  --dur-fast: 180ms;
+  --dur-med: 300ms;
+  --dur-slow: 600ms;
+}
+
+/* Accent Swatches (Configurable in Settings & Quick Preferences) */
+[data-accent="cyan"] {
+  --accent: #00aeef;
+  --accent-700: #0092cc;
+  --accent-deep: #008fc8;
+  --accent-sky: #29bdf0;
+  --accent-ice: #9ce0fa;
+  --accent-200: #bae9fb;
+  --accent-100: #dff5fd;
+  --accent-50: #eefafe;
+}
+
+[data-accent="teal"] {
+  --accent: #0d9488;
+  --accent-700: #0f766e;
+  --accent-deep: #115e59;
+  --accent-sky: #2dd4bf;
+  --accent-ice: #99f6e4;
+  --accent-200: #b2f5ea;
+  --accent-100: #ccfbf1;
+  --accent-50: #f0fdfa;
+}
+
+[data-accent="blue"] {
+  --accent: #2563eb;
+  --accent-700: #1d4ed8;
+  --accent-deep: #1e40af;
+  --accent-sky: #60a5fa;
+  --accent-ice: #bfdbfe;
+  --accent-200: #c7dfff;
+  --accent-100: #dbeafe;
+  --accent-50: #eff6ff;
+}
+
+[data-accent="indigo"] {
+  --accent: #6366f1;
+  --accent-700: #4f46e5;
+  --accent-deep: #4338ca;
+  --accent-sky: #818cf8;
+  --accent-ice: #c7d2fe;
+  --accent-200: #d0d8ff;
+  --accent-100: #e0e7ff;
+  --accent-50: #eef2ff;
+}
+
+[data-accent="coral"] {
+  --accent: #f1632d;
+  --accent-700: #d94e1b;
+  --accent-deep: #c2410c;
+  --accent-sky: #fb923c;
+  --accent-ice: #fed7aa;
+  --accent-200: #fbd5c4;
+  --accent-100: #fde7dc;
+  --accent-50: #fdf2ed;
+}
+
+/* Deep Slate Clinical Dark Mode */
+[data-theme="dark"] {
+  --page: #070a0f;
+  --shell: #0d121a;
+  --card: #131a25;
+  --sunk: #1a2331;
+  --sunk-2: #222e40;
+  --line: #212c3c;
+  --line-soft: #192230;
+  --line-strong: #324156;
+
+  --dark: #05070a;
+  --dark-2: #0f141e;
+  --dark-ink: #f8fafc;
+  --ink: #f1f5f9;
+  --ink-2: #cbd5e1;
+  --mute: #94a3b8;
+  --mute-2: #64748b;
+
+  --good: #34d399;
+  --good-bg: rgba(16, 185, 129, 0.18);
+  --warn: #fbbf24;
+  --warn-bg: rgba(245, 158, 11, 0.2);
+  --bad: #f87171;
+  --bad-bg: rgba(239, 68, 68, 0.2);
+  --indigo: #818cf8;
+  --indigo-bg: rgba(99, 102, 241, 0.2);
+  --violet: #a78bfa;
+  --violet-bg: rgba(139, 92, 246, 0.2);
+
+  --track: #1f2a3a;
+  --bar-muted: #283649;
+  --bar-track: #18212f;
+  --slot-border: #2b394e;
+
+  --sh-shell: 0 6px 24px rgba(0, 0, 0, 0.55), 0 34px 72px -24px rgba(0, 0, 0, 0.8);
+  --sh-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 14px 30px -22px rgba(0, 0, 0, 0.7);
+  --sh-float: 0 6px 16px rgba(0, 0, 0, 0.5), 0 26px 50px -20px rgba(0, 0, 0, 0.85);
+  --sh-pop: 0 14px 32px -8px rgba(0, 0, 0, 0.7), 0 30px 60px -24px rgba(0, 0, 0, 0.9);
+}
+
+[data-theme="dark"][data-accent="cyan"] {
+  --accent-50: rgba(0, 174, 239, 0.14);
+  --accent-100: rgba(0, 174, 239, 0.22);
+  --accent-200: rgba(0, 174, 239, 0.36);
+}
+[data-theme="dark"][data-accent="teal"] {
+  --accent-50: rgba(13, 148, 136, 0.16);
+  --accent-100: rgba(13, 148, 136, 0.25);
+  --accent-200: rgba(13, 148, 136, 0.4);
+}
+[data-theme="dark"][data-accent="blue"] {
+  --accent-50: rgba(37, 99, 235, 0.16);
+  --accent-100: rgba(37, 99, 235, 0.25);
+  --accent-200: rgba(37, 99, 235, 0.4);
+}
+[data-theme="dark"][data-accent="indigo"] {
+  --accent-50: rgba(99, 102, 241, 0.16);
+  --accent-100: rgba(99, 102, 241, 0.25);
+  --accent-200: rgba(99, 102, 241, 0.4);
+}
+[data-theme="dark"][data-accent="coral"] {
+  --accent-50: rgba(241, 99, 45, 0.16);
+  --accent-100: rgba(241, 99, 45, 0.25);
+  --accent-200: rgba(241, 99, 45, 0.4);
+}
+
+/* Compact Density */
+[data-density="compact"] {
+  --r-card: 18px;
+  --gap: 12px;
+  --card-pad: 15px;
+  --body-size: 13px;
+}
+
+/* Calm / Reduced Motion Mode (Exact Dashboard v55) */
+[data-calm="true"],
+[data-calm="true"] *,
+[data-calm="true"] *::before,
+[data-calm="true"] *::after {
+  --dur-fast: 0.01ms !important;
+  --dur-med: 0.01ms !important;
+  --dur-slow: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+  animation-delay: 0ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  transition-delay: 0ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-calm="false"]) *,
+  :root:not([data-calm="false"]) *::before,
+  :root:not([data-calm="false"]) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "HospitIQ — AI-Powered Hospital Management Dashboard",
+  "short_name": "HospitIQ",
+  "description": "Role-based AI-powered hospital management dashboard for clinical operations, bed utilization, scheduling, billing receipts, and team coordination.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#00AEEF",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

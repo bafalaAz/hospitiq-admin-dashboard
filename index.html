@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="cyan" data-density="comfortable" data-calm="false">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#00AEEF" />
+    <meta name="description" content="HospitIQ — Role-based AI-powered hospital management dashboard for clinical operations, bed utilization, scheduling, billing receipts, and team coordination." />
+    <title>HospitIQ — AI-Powered Hospital Management Dashboard</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
+  </head>
+  <body>
+    <div class="app-ambient" aria-hidden="true"></div>
+
+    <!-- Authenticated Application Shell -->
+    <div id="app-root" class="app-root">
+      <!-- Auth or Dashboard Shell injected dynamically by src/app.js -->
+    </div>
+
+    <!-- Global Overlay Roots -->
+    <div id="popover-root"></div>
+    <div id="palette-root"></div>
+    <div id="modal-root"></div>
+    <div id="drawer-root"></div>
+    <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+    <div id="confetti-root" class="confetti-layer" aria-hidden="true"></div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
